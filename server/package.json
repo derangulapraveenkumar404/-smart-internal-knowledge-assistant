@@ -1,0 +1,40 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "eval": "node tests/evaluateRAG.js",
+    "test": "node --test tests/unit/*.test.js",
+    "test:permissions": "node tests/testPermissions.js",
+    "test:rag": "node tests/testRAG.js",
+    "test:integration": "node --test tests/integration/*.test.js",
+    "test:all": "node --test tests/unit/*.test.js tests/integration/*.test.js",
+    "live:gemini": "node tests/live/geminiLive.js",
+    "live:chroma": "node tests/live/chromaLive.js",
+    "live:rag": "node tests/live/ragLive.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/genai": "^2.27.0",
+    "bcryptjs": "^3.0.3",
+    "chromadb": "^3.5.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.5",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.10.3",
+    "multer": "^2.4.0",
+    "pdf-parse": "^2.4.5"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^12.1.0",
+    "nodemon": "^3.1.14",
+    "pdf-lib": "^1.17.1"
+  }
+}

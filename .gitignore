@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Local data & uploads
+server/uploads/*
+!server/uploads/.gitkeep
+chroma_data/
+.chroma/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cursor / agent leftovers
+.agents/
+App-part*.txt
+skills-lock.json
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Local data & uploads
+server/uploads/*
+!server/uploads/.gitkeep
+chroma_data/
+.chroma/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cursor / agent leftovers
+.agents/
+App-part*.txt
+skills-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
