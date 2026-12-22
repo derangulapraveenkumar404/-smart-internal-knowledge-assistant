@@ -119,10 +119,9 @@ if (require.main === module) {
     }
 
     connectDB().then(() => {
-        const httpServer = app.listen(PORT, () => {
-            console.log(`Server running on http://localhost:${PORT}`);
-        });
-
+       const httpServer = app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
+});
         const shutdown = (signal) => {
             console.log(`${signal} received. Closing server gracefully.`);
             httpServer.close(() => {
